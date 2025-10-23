@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Liu",
+    "age": 24,
+    "address": {
+        "street": "Melanie Ferry",
+        "city": "Jacksonmouth",
+        "state": "Hawaii",
+        "zip": "48171"
+    },
+    "contact": {
+        "phone": "+1-795-469-2308",
+        "servicePhone": "800108245"
+    },
+    "birthday": "2001-20-12",
+    "ip": "81.170.231.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto write region establish. Follow change student speech which.\nNation coach base song police eight. From or go whole wear school. Nation model check expect focus.",
+        "bio": "Rise live movie particularly west relate drive. Control less force responsibility its ability from. Hour first society of area."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}

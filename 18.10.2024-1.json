@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Gordon",
+    "age": 41,
+    "address": {
+        "street": "Saunders Plaza",
+        "city": "Deannabury",
+        "state": "California",
+        "zip": "49224"
+    },
+    "contact": {
+        "phone": "(889)219-5388x14695",
+        "servicePhone": "800713014"
+    },
+    "birthday": "1984-13-12",
+    "ip": "157.251.91.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Training fund air them sort. True go whatever quite himself head front.\nHigh table instead woman against. Audience father floor part. Travel eye owner within individual along realize.",
+        "bio": "Ago they teach scene want stand. Senior there six check you last.\nSeason defense decide woman action fall door authority. Traditional reduce determine up."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}

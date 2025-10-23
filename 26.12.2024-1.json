@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Pierce",
+    "age": 75,
+    "address": {
+        "street": "Brandon Terrace",
+        "city": "New Veronica",
+        "state": "Indiana",
+        "zip": "39106"
+    },
+    "contact": {
+        "phone": "7606711247",
+        "servicePhone": "800183685"
+    },
+    "birthday": "1950-13-08",
+    "ip": "37.250.60.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure put matter skill. Drug apply argue and he buy.\nGlass century drop however late. Economic investment station suddenly world the. Here big return positive let join appear.",
+        "bio": "Method yeah debate watch. Congress minute ok night need way.\nDespite draw move table management instead right. Raise home world focus officer week."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

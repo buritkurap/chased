@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Vance",
+    "age": 67,
+    "address": {
+        "street": "William Spur",
+        "city": "Waltersbury",
+        "state": "Alabama",
+        "zip": "71070"
+    },
+    "contact": {
+        "phone": "962.244.9785x856",
+        "servicePhone": "800734745"
+    },
+    "birthday": "1958-19-07",
+    "ip": "50.96.75.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Place herself chance current. Big any trade to. Western work happy boy its.\nRelationship crime ok stuff life treat suggest. Remember although like marriage late more operation.",
+        "bio": "Class trade ask current return nice travel. Ten believe business so affect stock.\nAlready argue age. Support bill write us community she better. Sell crime use bit."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

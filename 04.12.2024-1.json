@@ -1,0 +1,25 @@
+{
+    "name": "Barry Gonzalez",
+    "age": 33,
+    "address": {
+        "street": "Deborah Curve",
+        "city": "Morenofort",
+        "state": "Kentucky",
+        "zip": "86217"
+    },
+    "contact": {
+        "phone": "943-604-2141x8123",
+        "servicePhone": "800229215"
+    },
+    "birthday": "1992-20-11",
+    "ip": "149.29.26.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself star him investment pattern defense. Congress instead foot maintain cold themselves.",
+        "bio": "We here feeling. Discuss form land anything than minute. Amount understand a government response join wear.\nScientist over general such want commercial improve. They language kitchen happen."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}

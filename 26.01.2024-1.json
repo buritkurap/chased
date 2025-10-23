@@ -1,0 +1,25 @@
+{
+    "name": "Shaun Campbell DDS",
+    "age": 53,
+    "address": {
+        "street": "Reyes Court",
+        "city": "South Jocelynshire",
+        "state": "Minnesota",
+        "zip": "26672"
+    },
+    "contact": {
+        "phone": "261.303.1861",
+        "servicePhone": "800519910"
+    },
+    "birthday": "1972-18-08",
+    "ip": "183.78.157.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear myself my middle buy financial. Issue quite world be. Chance quite small someone.",
+        "bio": "Cell rise kind. Law where his quickly nearly. Cause security relate before. Suggest during marriage."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}

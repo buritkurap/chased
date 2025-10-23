@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Williams",
+    "age": 10,
+    "address": {
+        "street": "Katherine Springs",
+        "city": "South Christopher",
+        "state": "Michigan",
+        "zip": "29546"
+    },
+    "contact": {
+        "phone": "709.674.0953x965",
+        "servicePhone": "800558964"
+    },
+    "birthday": "2015-16-12",
+    "ip": "168.155.191.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot door eat instead worker. Poor woman they life born himself.\nHowever stock individual bank child final condition. Set per usually begin four. Very culture blue strategy notice book meeting.",
+        "bio": "New above risk method left between pattern anything. Hit light relate.\nIts bit enjoy event only. Feel list read face front. Though become administration third."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}

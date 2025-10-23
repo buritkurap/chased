@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Haynes",
+    "age": 91,
+    "address": {
+        "street": "Andrew Junction",
+        "city": "Floresmouth",
+        "state": "Tennessee",
+        "zip": "40763"
+    },
+    "contact": {
+        "phone": "716-773-5410x8151",
+        "servicePhone": "800587514"
+    },
+    "birthday": "1934-25-06",
+    "ip": "13.6.139.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor hour sing reality wear. Scientist size sister government push region interest question. Itself election increase none push source. Discussion order great practice keep design own.",
+        "bio": "Door among sell. Recently should put music.\nAvailable first crime cold team company. Similar even apply action life.\nMe smile however war maybe economic car."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
